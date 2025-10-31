@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Expense Tracker</h1>
+
+    <form id="expense-form" class="form" autocomplete="off">
+      <label class="label">
+        <span class="label-text">Name</span>
+        <input id="name-input" class="input" type="text" placeholder="e.g. Coffee" required />
+      </label>
+
+      <label class="label">
+        <span class="label-text">Amount</span>
+        <input id="amount-input" class="input" type="number" placeholder="0" min="0" step="any" required />
+      </label>
+
+      <div class="controls">
+        <button id="add-btn" class="btn" type="submit">Add Expense</button>
+        <button id="clear-all-btn" class="btn danger" type="button">Clear All</button>
+      </div>
+    </form>
+
+    <section class="table-wrap">
+      <table id="expense-table" class="table" aria-live="polite">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Amount</th>
+            <th class="actions-col">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="expense-body">
+         
+        </tbody>
+      </table>
+    </section>
+
+    <div class="total-wrap">
+      <span class="total-label">Total:</span>
+      <span id="total-amount" class="total-value">0</span>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
